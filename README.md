@@ -6,7 +6,7 @@
 ![NumPy](https://img.shields.io/badge/NumPy-vectorization-013243?logo=numpy)
 ![License MIT](https://img.shields.io/badge/license-MIT-blue)
 
-Practices from my **Parallel and Concurrent Programming** course, organized as one lab. They cover threads,
+Tests and coding excercises from my **Parallel and Concurrent Programming** course, organized as one lab. They cover threads,
 synchronization (Producer–Consumer, Readers–Writers), processes, `asyncio`, the actor model and NumPy vectorization, and each one measures
 its own results against a sequential version.
 
@@ -77,8 +77,7 @@ python 07_modelo_actores/actores_asyncio.py
 python 08_comparativa/hilos_vs_procesos.py               # optional: N and number of parts
 ```
 
-Code and comments are in Spanish, as written for the course. To update the chart with your own measurements, edit the
-values in [`docs/generar_grafica.py`](docs/generar_grafica.py) and run it.
+Code and comments are in Spanish, as written for the course.
 
 <details>
 <summary>Sample output: actor model</summary>

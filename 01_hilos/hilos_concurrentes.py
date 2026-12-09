@@ -1,5 +1,5 @@
 # Programación Paralela y Concurrente
-# Práctica 2 – Introducción al uso de hilos (ejecución concurrente)
+# Práctica 1 – Introducción al uso de hilos (ejecución concurrente)
 # Damian Garibay
 
 import threading

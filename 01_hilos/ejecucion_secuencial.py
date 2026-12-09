@@ -1,5 +1,5 @@
 # Programación Paralela y Concurrente
-# Práctica 2, parte 2 – La misma tarea sin hilos (ejecución secuencial)
+# Práctica 1, parte 2 – La misma tarea sin hilos (ejecución secuencial)
 # Damian Garibay
 
 import time

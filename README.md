@@ -6,7 +6,7 @@
 ![NumPy](https://img.shields.io/badge/NumPy-vectorization-013243?logo=numpy)
 ![License MIT](https://img.shields.io/badge/license-MIT-blue)
 
-Tests and coding excercises from my **Parallel and Concurrent Programming** course, organized as one lab. They cover threads,
+Tests and coding exercises from my **Parallel and Concurrent Programming** course, organized as one lab. They cover threads,
 synchronization (Producer–Consumer, Readers–Writers), processes, `asyncio`, the actor model and NumPy vectorization, and each one measures
 its own results against a sequential version.
 

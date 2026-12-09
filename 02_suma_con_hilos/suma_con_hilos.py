@@ -1,5 +1,5 @@
 # Programación Paralela y Concurrente
-# Práctica 1 – Uso de hilos (threads) en Python
+# Práctica 2 – Uso de hilos (threads) en Python
 # Damian Garibay
 #
 # Uso: python suma_con_hilos.py [número de hilos]
